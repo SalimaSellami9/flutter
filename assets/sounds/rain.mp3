@@ -1,0 +1,4 @@
+import 'package:audioplayers/audioplayers.dart';
+
+final player = AudioPlayer();
+player.play(AssetSource('sounds/rain.mp3'));
